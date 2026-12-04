@@ -1,0 +1,15 @@
+- title: Home
+  url: /
+  key: home
+- title: About
+  url: /about/
+  key: about
+- title: Computer Graphics
+  url: /computergraphics/
+  key: computergraphics
+- title: Python
+  url: /python
+  key: python
+- title: Pardon Our Dust
+  url: /pardon-our-dust/
+  key: pardon-our-dust
