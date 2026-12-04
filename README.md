@@ -5,9 +5,9 @@ This site is built with GitHub Pages and Jekyll. The main pages share
 the navigation. The graphics demos retain their existing standalone pages and
 stylesheet.
 
-To add a page, create an `index.html` in a new directory with Jekyll front
+To add a page, create an `index.md` in a new directory with Jekyll front
 matter specifying `layout: default` and a `title`. Add a link from
-`pardon-our-dust/index.html` to use that page as a starting point for new
+`pardon-our-dust/index.md` to use that page as a starting point for new
 content. To also add it to the main navigation, add an entry to
 `_data/navigation.yml` and set the page's `nav` to the same `key`.
 
